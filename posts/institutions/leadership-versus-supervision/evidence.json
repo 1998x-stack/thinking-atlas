@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "source": {
+    "original_path": "posts/institutions/leadership-versus-supervision/source.md",
+    "source_type": "original_synthesis",
+    "record_date": "2026-12-02",
+    "notes": "独立研究文章；用户指定的公开讨论主题仅作问题线索，没有直接转载外部长篇原文"
+  },
+  "research_status": "partial",
+  "independent_recheck": "partial_literature_check_only",
+  "source_urls": [
+    {
+      "id": "s1",
+      "title": "The Bases of Social Power",
+      "url": "https://explore.psychsafety.com/n/french-raven-1959/",
+      "kind": "theory_reference",
+      "scope": "权力基础分类"
+    },
+    {
+      "id": "s2",
+      "title": "Promotions and the Peter Principle",
+      "url": "https://doi.org/10.1093/qje/qjz022",
+      "kind": "peer_reviewed",
+      "scope": "销售人员晋升和管理绩效错配的研究"
+    },
+    {
+      "id": "s3",
+      "title": "Job Demands–Resources model: state of the art",
+      "url": "https://doi.org/10.1108/02683940710733115",
+      "kind": "peer_reviewed_review",
+      "scope": "工作要求和资源的理论框架"
+    },
+    {
+      "id": "s4",
+      "title": "Self-determination theory and the facilitation of intrinsic motivation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11392867/",
+      "kind": "peer_reviewed",
+      "scope": "自主性胜任感关系联结"
+    },
+    {
+      "id": "s5",
+      "title": "Psychological Safety and Learning Behavior in Work Teams",
+      "url": "https://doi.org/10.2307/2666999",
+      "kind": "peer_reviewed",
+      "scope": "心理安全与团队学习行为的研究关联"
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "statement": "正式权力与专家权力在理论上可区分",
+      "evidence": "s1",
+      "classification": "FACT_theory_classification"
+    },
+    {
+      "id": "C2",
+      "statement": "部分企业销售人员的晋升决策存在个人业绩与管理潜力错配风险",
+      "evidence": "s2",
+      "classification": "FACT_with_scope"
+    },
+    {
+      "id": "C3",
+      "statement": "工作要求与资源的共同考虑是JD-R框架核心",
+      "evidence": "s3",
+      "classification": "FACT_theory"
+    },
+    {
+      "id": "C4",
+      "statement": "自我决定理论强调自主性胜任感关系联结",
+      "evidence": "s4",
+      "classification": "FACT_theory"
+    },
+    {
+      "id": "C5",
+      "statement": "团队心理安全与学习行为相关",
+      "evidence": "s5",
+      "classification": "FACT_with_scope"
+    },
+    {
+      "id": "C6",
+      "statement": "年轻人普遍比过去更不尊重领导",
+      "classification": "UNKNOWN",
+      "evidence": null
+    },
+    {
+      "id": "C7",
+      "statement": "所有消耗型管理者有意阻碍员工成长",
+      "classification": "UNVERIFIED_HYPOTHESIS",
+      "evidence": null
+    }
+  ],
+  "limitations": [
+    "只对部分理论来源进行了书目和摘要核查，未对所有原始研究数据独立复现",
+    "文学、影视类比没有作为组织效果证据",
+    "没有可比的跨年代、跨行业领导评价数据",
+    "机制图并非统计图，交互观察表不是临床或组织测量工具"
+  ],
+  "next_action": "补充代表性员工调查及组织考核数据，以验证管理行为和长期结果之间的关系"
+}
