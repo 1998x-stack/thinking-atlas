@@ -857,5 +857,31 @@
       "src": "assets/mechanism.svg",
       "caption": "有限准入、潜在租金、营运成本与职业选择的条件关系；机制示意，不代表实测因果"
     }
+  },
+  {
+    "slug": "leadership-versus-supervision",
+    "title": "为什么我们越来越不尊重领导？从监工式管理到真正领导力",
+    "subtitle": "职位不等于能力：透过权力、资源、晋升激励和员工成长，重新审视组织里的管理关系。",
+    "category": "institutions",
+    "topic": "institutional-design",
+    "status": "published",
+    "research_status": "partial",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "reading_minutes": 18,
+    "tags": [
+      "领导力",
+      "管理学",
+      "组织行为",
+      "职场",
+      "权责分离",
+      "职业资本"
+    ],
+    "summary": "从职位权力与专业尊重的分离出发，解释不可能任务、责任转嫁、微观管理与成长抑制的机制，并提供可操作的管理行为观察和任务边界沟通框架。",
+    "source_path": "posts/institutions/leadership-versus-supervision/source.md",
+    "cover": {
+      "src": "assets/mechanism.svg",
+      "caption": "消耗型管理和发展型领导的两条组织机制概念图；不是实证统计数据"
+    }
   }
 ]
